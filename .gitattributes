@@ -1,0 +1,2 @@
+data/train_ready.jsonl filter=lfs diff=lfs merge=lfs -text
+data/train_ready_22k.jsonl filter=lfs diff=lfs merge=lfs -text
