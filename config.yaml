@@ -1,0 +1,8 @@
+openai:
+  api_key: ""
+
+anthropic:
+  api_key: ""
+
+huggingface:
+  hf_token: ""
